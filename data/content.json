@@ -1,0 +1,248 @@
+{
+ "project": {
+  "title": "看见海南",
+  "subtitle": "海南文旅资源图谱",
+  "en": "SEEING HAINAN · A MAP OF CULTURE & TOURISM RESOURCES",
+  "quote": "以前觉得在海南就是看海，这次发现，海只是它的封面。",
+  "quote_by": "北京游客 周娅希（《人民日报海外版》2026-11-16）"
+ },
+ "chapters": [
+  {
+   "key": "ch1",
+   "name": "看见山海",
+   "en": "NATURE",
+   "color": "#1677A6",
+   "img": "assets/img/ch1.jpg",
+   "metrics": [
+    {
+     "n": "1,944",
+     "label": "公里海岸线"
+    },
+    {
+     "n": "68",
+     "label": "处海湾"
+    },
+    {
+     "n": "4,269",
+     "label": "km² 热带雨林国家公园"
+    }
+   ],
+   "facts": [
+    "海南长臂猿 7 群 44 只（2025年底）",
+    "热带雨林国家公园记录高等植物 4,367 种 · 脊椎动物 651 种",
+    "海岛面积 3.39 万 km² · 千米以上峰体 81 座 · 热泉 70多处"
+   ]
+  },
+  {
+   "key": "ch2",
+   "name": "看见文脉",
+   "en": "HERITAGE",
+   "color": "#C8442F",
+   "img": "assets/img/ch2.jpg",
+   "metrics": [
+    {
+     "n": "32",
+     "label": "项国家级非遗"
+    },
+    {
+     "n": "约 3,000",
+     "label": "年黎锦纺染织绣"
+    },
+    {
+     "n": "929",
+     "label": "年前苏轼登琼"
+    }
+   ],
+   "facts": [
+    "黎锦技艺：纺 · 染 · 织 · 绣四道工序 · 5 种方言传承",
+    "2006年第一批国家级非遗 · 列入急需保护的非物质文化遗产名录 · 2024年12月转入人类非物质文化遗产代表作名录",
+    "苏轼 929 年前登琼，居住 3 年，留诗「九死南荒吾不恨，兹游奇绝冠平生」",
+    "国家级非遗 32 项 · 省级非遗 71 项"
+   ]
+  },
+  {
+   "key": "ch3",
+   "name": "看见目的地",
+   "en": "DESTINATIONS",
+   "color": "#F28C28",
+   "img": "assets/img/ch3.jpg",
+   "metrics": [
+    {
+     "n": "94",
+     "label": "家 A 级景区（5A×7）"
+    },
+    {
+     "n": "988.2",
+     "label": "km 环岛旅游公路 · 串联 12 市县"
+    },
+    {
+     "n": "3",
+     "label": "家国家级旅游度假区"
+    }
+   ],
+   "facts": [
+    "A级景区 94 家：5A×7 · 4A×44（截至 2025年3月）",
+    "环岛旅游公路 988.2 km · 40 个驿站 · 45 个观景台（2023年12月 通车）",
+    "国家级旅游度假区 3 家 · 新增旅游场景 5 处"
+   ]
+  },
+  {
+   "key": "ch4",
+   "name": "看见活力",
+   "en": "VITALITY",
+   "color": "#2E8B57",
+   "img": "assets/img/ch4.jpg",
+   "metrics": [
+    {
+     "n": "1.06",
+     "label": "亿人次 · 2025 全年"
+    },
+    {
+     "n": "2,254.32",
+     "label": "亿元游客总花费"
+    },
+    {
+     "n": "475.40",
+     "label": "万人次 · 2026 国庆 +13.1%"
+    }
+   ],
+   "facts": [
+    "2026 年 1–9 月入境游客 142.79 万人次（+43.1%）",
+    "国庆假期：游客 475.4 万人次（+13.1%）· 花费 68.75 亿元（+14.7%）",
+    "三大气象：文化有根 · 消费有链 · 服务有质"
+   ],
+   "chart": {
+    "title": "游客接待量（万人次）",
+    "labels": [
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "values": [
+     9000.62,
+     9720.78,
+     10607.48
+    ],
+    "unit": "万"
+   }
+  }
+ ],
+ "sources": [
+  {
+   "name": "《人民日报海外版》2026-11-16 第12版《活力自贸港 魅力海南岛 琼岛文旅尽显三重气象》，经“海南发布”转载",
+   "urls": [
+    "http://finance.sina.com.cn/wm/2026-11-16/doc-iniyxchy8900883.shtml"
+   ]
+  },
+  {
+   "name": "海南省人民政府网《海南概览·地理位置》；阳光海南网《海南基本信息·概况》",
+   "urls": [
+    "https://www.explorehainan.com/zh/tansuo/jibenqk.shtml",
+    "https://www.explorehainan.com/zh/tansuo/wanqu.shtml"
+   ]
+  },
+  {
+   "name": "新华社研究院 2026-11-19《雨林起长歌——中国热带雨林保护的“海南样板”》；海南热带雨林国家公园管理局官网",
+   "urls": [
+    "https://www.news.cn/politics/20261119/476efd904afe4e36853427b6387f77a2/c.html",
+    "https://www.forestry.gov.cn/c/www/zhzs/655656.jhtml"
+   ]
+  },
+  {
+   "name": "海口市人民政府网《雷琼海口火山群世界地质公园》",
+   "urls": [
+    "https://www.haikou.gov.cn/sq/lsmc/mcms/yljq/202103/t273205.shtml"
+   ]
+  },
+  {
+   "name": "海口市人民政府网《东寨港红树林自然保护区》",
+   "urls": [
+    "https://www.haikou.gov.cn/sq/lsmc/mcms/yljq/201908/t273204.shtml"
+   ]
+  },
+  {
+   "name": "中国非物质文化遗产网 2025-05《〈非遗里的中国〉走进海南》",
+   "urls": [
+    "https://www.ihchina.cn/project_details/30871.html"
+   ]
+  },
+  {
+   "name": "中国非物质文化遗产网《黎族传统纺染织绣技艺》；张君《黎族传统纺染织绣技艺的审美表达》",
+   "urls": [
+    "https://www.ihchina.cn/project_details/14284/"
+   ]
+  },
+  {
+   "name": "《海南日报》2025-03-29《海南A级旅游景区上新》",
+   "urls": [
+    "http://hi.people.com.cn/n2/2025/0329/c231190-41179795.html"
+   ]
+  },
+  {
+   "name": "《海南日报》2025-03-29《海南A级旅游景区上新》（人民网海南频道转载，含 5A 级 7 家）",
+   "urls": [
+    "http://hi.people.com.cn/n2/2025/0329/c231190-41179795.html"
+   ]
+  },
+  {
+   "name": "文化和旅游部国家级旅游度假区名单；《海南日报》2024-06-21",
+   "urls": [
+    "https://zykf.mct.gov.cn/lyj/djq/map_table.aspx",
+    "http://www.hinews.cn/news/system/2024/06/21/033167777.shtml"
+   ]
+  },
+  {
+   "name": "人民网/中国交建 2023-12 海南环岛旅游公路通车报道（原文链接核查时 HTTP 521 不可达，附人民网备用链接）",
+   "urls": [
+    "https://www.ccccltd.cn/news/mtjj/202401/t20240103_212411.html",
+    "http://hi.people.com.cn/n2/2023/1218/c231190-40682083.html"
+   ]
+  },
+  {
+   "name": "海南省旅游和文化广电体育厅 2026-10-08 国庆假期数据",
+   "urls": [
+    "http://hi.people.com.cn/n2/2026/1008/c231190-41716521.html"
+   ]
+  },
+  {
+   "name": "《2023年海南省国民经济和社会发展统计公报》",
+   "urls": [
+    "https://stats.hainan.gov.cn/tjj/tjgb/fzgb/2023/202402/t20240220_3598617.html"
+   ]
+  },
+  {
+   "name": "《2024年海南省国民经济和社会发展统计公报》",
+   "urls": [
+    "https://stats.hainan.gov.cn/tjj/tjgb/fzgb/2023_87039/202503/t20250313_3832017.html"
+   ]
+  },
+  {
+   "name": "《2025年海南省国民经济和社会发展统计公报》",
+   "urls": [
+    "https://stats.hainan.gov.cn/tjj/tjgb/fzgb/2023_88252/202602/t20260226_4032927.html"
+   ]
+  },
+  {
+   "name": "中国中免2025年年度报告（引海口海关统计）",
+   "urls": [
+    "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033004518_c.pdf"
+   ]
+  },
+  {
+   "name": "南国都市报/中新网海南 2026-12-02《海南给游客吃下旅游“定心丸”》",
+   "urls": [
+    "https://www.hi.chinanews.com.cn/hnnew/2026-12-02/749800.html"
+   ]
+  }
+ ],
+ "footer": "刘近垚 · 学号 2614416041Z · 指导教师 李娜 · 信息可视化设计结课作品",
+ "longSegs": [
+  "assets/img/long/seg-01.jpg",
+  "assets/img/long/seg-02.jpg",
+  "assets/img/long/seg-03.jpg",
+  "assets/img/long/seg-04.jpg",
+  "assets/img/long/seg-05.jpg",
+  "assets/img/long/seg-06.jpg"
+ ],
+ "longNote": "看见海南_长图 · 1080 × 9732 · 四章节 + 来源"
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>看见海南：海南文旅资源图谱</title>
+<meta name="description" content="海南文旅资源图谱 · 信息可视化设计结课作品">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%233359FC'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">看见海南</a>
+    <nav class="nav">
+      <a href="#map">地图</a>
+      <a href="#chapters">章节</a>
+      <a href="#works">作品</a>
+      <a href="#quiz">测验</a>
+      <a href="#sources">来源</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+  <!-- 1. Hero -->
+  <section class="hero">
+    <div class="hero-media">
+      <img src="assets/img/cover.jpg" alt="看见海南 封面插画" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-title">
+        <h1>看见海南</h1>
+        <p class="hero-sub">海南文旅资源图谱</p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <span class="kicker">信息可视化设计 · 结课作品</span>
+      <span class="dots" aria-hidden="true">
+        <i style="background:#1677A6"></i><i style="background:#C8442F"></i><i style="background:#F28C28"></i><i style="background:#2E8B57"></i>
+      </span>
+    </div>
+  </section>
+
+  <!-- 2. 可点击资源地图 -->
+  <section class="sec" id="map">
+    <h2 class="sec-t">资源地图<span class="sec-en">RESOURCE MAP</span></h2>
+    <div class="card map-card">
+      <div class="chips" id="chips"></div>
+      <svg id="island" xmlns="http://www.w3.org/2000/svg" role="img"
+           aria-label="海南岛资源点位示意地图"></svg>
+      <p class="map-note" id="mapNote">点位为示意定位 · 共 24 个资源点位</p>
+    </div>
+    <ol class="plist" id="plist"></ol>
+  </section>
+
+  <!-- 3. 四章节数据卡 -->
+  <section class="sec" id="chapters">
+    <h2 class="sec-t">四章节<span class="sec-en">CHAPTERS</span></h2>
+    <div id="chCards"></div>
+  </section>
+
+  <!-- 4. 作品展示 -->
+  <section class="sec" id="works">
+    <h2 class="sec-t">作品展示<span class="sec-en">WORKS</span></h2>
+
+    <h3 class="sub-t">静态长图</h3>
+    <div class="card long-note" id="longNote"></div>
+    <div id="longwrap"></div>
+    <p class="fine">点按任意分段可放大查看</p>
+
+    <h3 class="sub-t">动态短片</h3>
+    <figure class="vid">
+      <video src="assets/vid/short-90s.mp4" poster="assets/img/poster-90s.jpg"
+             controls playsinline preload="none"></video>
+      <figcaption>90 秒竖屏数据短片</figcaption>
+    </figure>
+    <figure class="vid">
+      <video src="assets/vid/explainer.mp4" poster="assets/img/poster-explainer.jpg"
+             controls playsinline preload="none"></video>
+      <figcaption>2 分钟作品图解</figcaption>
+    </figure>
+  </section>
+
+  <!-- 5. 小测验 -->
+  <section class="sec" id="quiz">
+    <h2 class="sec-t">小测验<span class="sec-en">QUIZ</span></h2>
+    <div class="card quiz-card" id="quizCard"></div>
+  </section>
+
+  <!-- 6. 数据来源 -->
+  <section class="sec" id="sources">
+    <h2 class="sec-t">数据来源<span class="sec-en">SOURCES</span></h2>
+    <ol class="src-list" id="srcList"></ol>
+  </section>
+
+  <footer class="footer" id="footer"></footer>
+</main>
+
+<!-- 点位底部弹层 -->
+<div class="sheet-mask" id="sheetMask" hidden></div>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true">
+  <div class="sheet-grip"></div>
+  <div class="sheet-head">
+    <span class="sheet-no" id="sNo"></span>
+    <h3 id="sName"></h3>
+    <span class="sheet-ch" id="sCh"></span>
+  </div>
+  <dl class="sheet-fields" id="sFields"></dl>
+  <button class="sheet-close" id="sClose" type="button">关闭</button>
+</div>
+
+<!-- 长图放大查看 -->
+<div class="viewer" id="viewer" hidden>
+  <img id="viewerImg" alt="长图分段放大查看">
+  <button class="viewer-close" id="viewerClose" type="button">关闭</button>
+</div>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
